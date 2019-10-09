@@ -23,7 +23,7 @@ On this page, you are going to find any special terminology we have in the appli
 
 **Source:** [Best Tracker Apps](https://www.happierhuman.com/best-mood-tracker-apps/)
 
-### License for our project: 
+### License
 MIT License
 
 Copyright (c) 2019 CMPUT301F19T09
