@@ -20,6 +20,6 @@ On this page, you are going to find any special terminology we have in the appli
 9. SmilingMind
 10. iMoodJournal
 11. MindShift
-Information about the apps can be found [here](https://www.happierhuman.com/best-mood-tracker-apps/):
+**Source: ** [Tracker Apps](https://www.happierhuman.com/best-mood-tracker-apps/):
 
 ### License for our project: MIT
