@@ -2,7 +2,11 @@
 On this page, you are going to find any special terminology we have in the application domain (i.e., not programming terms). Using the list below, you can find useful informational references or links to related or competitive products. 
 
 ### Terminology
-1. 
+- **Mood-tracking app:** An application that helps you record your feelings and moods and analyze them in a timeline.
+- **User:** The individual that uses the application to record moods.
+- **Moods:** Feelings/Opinions on an event or a specific date.
+- **Event:** An event can be anything from daily individual activities to events that have more than than one participant.
+- **Participant:** A user that is somehow related to an event.
 
 ### Competetive Apps
 1. Daylio
