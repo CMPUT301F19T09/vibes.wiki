@@ -5,7 +5,7 @@ On this page, you are going to find any special terminology we have in the appli
 - **Mood-tracking app:** An application that helps you record your feelings and moods and analyze them in a timeline.
 - **User:** The individual that uses the application to record moods.
 - **Moods:** Feelings/Opinions on an event or a specific date.
-- **Event:** An event can be anything from daily individual activities to events that have more than than one participant.
+- **Event:** An event can be anything from daily individual activities to social events that have more than than one participant.
 - **Participant:** A user that is somehow related to an event.
 
 ### Competetive Apps
