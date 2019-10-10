@@ -10,27 +10,27 @@ On this page, you are going to find any special terminology we have in the appli
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
-(Android)[https://play.google.com/store/apps/details?id=net.daylio&hl=en]| (IOS)[https://itunes.apple.com/us/app/daylio-journal-diary-moods/id1194023242?mt=8]
+[Android](https://play.google.com/store/apps/details?id=net.daylio&hl=en) | [IOS](https://itunes.apple.com/us/app/daylio-journal-diary-moods/id1194023242?mt=8)
 2. MoodKit
-(IOS)[https://itunes.apple.com/us/app/moodkit-mood-improvement-tools/id427064987?mt=8]
+[IOS](https://itunes.apple.com/us/app/moodkit-mood-improvement-tools/id427064987?mt=8)
 3. Worry Watch
-(IOS)[https://itunes.apple.com/us/app/worry-watch-anxiety-stress/id693833917?mt=8]
+[IOS](https://itunes.apple.com/us/app/worry-watch-anxiety-stress/id693833917?mt=8)
 4. eMoods
-(Android)[https://play.google.com/store/apps/details?id=my.tracker&hl=en] | (IOS)[https://itunes.apple.com/us/app/emoods-bipolar-mood-tracker/id1184456130?mt=8]
+[Android](https://play.google.com/store/apps/details?id=my.tracker&hl=en) | [IOS](https://itunes.apple.com/us/app/emoods-bipolar-mood-tracker/id1184456130?mt=8)
 5. MoodTrack Diary
-(Android)[https://play.google.com/store/apps/details?id=com.moodtrak.diary] | (IOS)[https://itunes.apple.com/us/app/moodtrack-social-diary/id549251057?mt=8]
+[Android](https://play.google.com/store/apps/details?id=com.moodtrak.diary) | [IOS](https://itunes.apple.com/us/app/moodtrack-social-diary/id549251057?mt=8)
 6. aiMei
-(Android)[https://play.google.com/store/apps/details?id=bpu.aimei&hl=en] | (IOS)[https://itunes.apple.com/us/app/aimei/id1221248751?mt=8]
+[Android](https://play.google.com/store/apps/details?id=bpu.aimei&hl=en) | [IOS](https://itunes.apple.com/us/app/aimei/id1221248751?mt=8)
 7. Breathe2Relax
-(Android)[https://play.google.com/store/apps/details?id=org.t2health.breathe2relax&hl=en] | (IOS)[https://itunes.apple.com/us/app/breathe2relax/id425720246?mt=8]
+[Android](https://play.google.com/store/apps/details?id=org.t2health.breathe2relax&hl=en) | [IOS](https://itunes.apple.com/us/app/breathe2relax/id425720246?mt=8)
 8. RealifeChange
-(IOS)[https://itunes.apple.com/us/app/realifechange/id962955498?mt=8]
+[IOS](https://itunes.apple.com/us/app/realifechange/id962955498?mt=8)
 9. SmilingMind
-(Android)[https://play.google.com/store/apps/details?id=com.smilingmind.app&hl=en] | (IOS)[https://itunes.apple.com/ph/app/smiling-mind/id560442518?mt=8]
+[Android](https://play.google.com/store/apps/details?id=com.smilingmind.app&hl=en) | [IOS](https://itunes.apple.com/ph/app/smiling-mind/id560442518?mt=8)
 10. iMoodJournal
-(Android)[https://play.google.com/store/apps/details?id=com.inexika.imood&hl=en] | (IOS)[https://itunes.apple.com/us/app/imoodjournal-mood-diary/id517952128?mt=8]
+[Android](https://play.google.com/store/apps/details?id=com.inexika.imood&hl=en) | [IOS](https://itunes.apple.com/us/app/imoodjournal-mood-diary/id517952128?mt=8)
 11. MindShift
-(Android)[https://play.google.com/store/apps/details?id=com.bstro.MindShift&hl=en_GB] | (IOS)[https://itunes.apple.com/us/app/mindshift-cbt-anxiety-canada/id634684825?mt=8]
+[Android](https://play.google.com/store/apps/details?id=com.bstro.MindShift&hl=en_GB) | [IOS](https://itunes.apple.com/us/app/mindshift-cbt-anxiety-canada/id634684825?mt=8)
 
 ### License
 MIT License
