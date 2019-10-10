@@ -7,6 +7,8 @@ On this page, you are going to find any special terminology we have in the appli
 - **Moods:** Feelings/Opinions on an event or a specific date.
 - **Event:** An event can be anything from daily individual activities to social events that have more than than one participant.
 - **Participant:** A user that is somehow related to an event.
+- **Mood Change:** A user going back on a mood he recorded, and changing properties related to it.
+
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
