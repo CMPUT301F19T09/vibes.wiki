@@ -1,7 +1,6 @@
-# Part 2
+# Part 2 - to be updated.
 ### Fatih Aktas
-- Contributed to glossary page on wiki
-- Contributed to home page on wiki
+- Contributed to the UI 
 ### Adrian Leung
 - Contributed to the UI 
 ### Grayson Germsheid
