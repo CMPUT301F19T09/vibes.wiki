@@ -1,5 +1,3 @@
-# Sprint Planning, Scrum Minutes, and Reviews
-
 ### Sprint Meeting Plan  
 3 week sprints with two meeting times during a week (Thursday 5:00pm (in lab) & Sunday 3:00pm)
 
