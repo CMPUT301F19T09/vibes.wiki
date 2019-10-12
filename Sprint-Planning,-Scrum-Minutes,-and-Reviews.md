@@ -26,7 +26,8 @@
 ## [Sunday, October 6th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-October-6th,-2019)
 Project part 2 planning
 
-## [Thursday, October 10th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-10th,-2019) Project part 2 scrum
+## [Thursday, October 10th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-10th,-2019)
+Project part 2 scrum
 
 
 ## Sunday, October 13th, 2019
