@@ -2,6 +2,7 @@
 ### Fatih Aktas
 - Contributed to the UI
 - Created Android Studio project
+- Created general wiki layout
 ### Adrian Leung
 - Contributed to the UI 
 ### Grayson Germsheid
@@ -12,6 +13,7 @@
 - Contributed to the UI
 - Created product backlog
 - Recorded meeting minutes for 2 scrums
+- Added scrum minutes section to wiki
 ### David Herczeg
 - Contributed to the UI 
 # Part 3
