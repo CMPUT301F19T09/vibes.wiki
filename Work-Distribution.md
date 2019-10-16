@@ -3,6 +3,8 @@
 - Contributed to the UI
 - Created Android Studio project
 - Created general wiki layout
+- Created some UI mockup descriptions
+- Added project details/links on wiki
 ### Adrian Leung
 - Contributed to the UI 
 ### Grayson Germsheid
