@@ -12,7 +12,7 @@ On this page, you are going to find any special terminology we have in the appli
 - **Second User:** A user registered with a unique username but is not the user operating a session(First User). When a first user is looking at a user on the app. The user he is looking at is defined as the second user.
 - **State of a user:** The state of a user corresponds to the final situation of a user. It can be related to the latest event that a user participated in or a mood that he posted, or edited.
 - **User's comment:** The users can post reasoning to their moods. A user can view the reason for a mood.
-- **Mood Event: ** A mood event is a mood that can have more than one participant. It can have the same properties that a mood has. (Same as Event)
+- **Mood Event:** A mood event is a mood that can have more than one participant. It can have the same properties that a mood has. (Same as Event)
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
