@@ -12,6 +12,7 @@
 ### Taylor Zowtuk
 - Contributed to the UI
 - Created product backlog
+- Created some UI mockup descriptions
 - Recorded meeting minutes for 2 scrums
 - Added scrum minutes section to wiki
 ### David Herczeg
