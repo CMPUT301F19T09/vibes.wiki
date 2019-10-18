@@ -32,3 +32,6 @@ Project part 2 scrum
 
 ## Sunday, October 13th, 2019
 Meeting skipped due to holiday.
+
+## [Thursday, October 17th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-17th,-2019)
+Project part 2 review
