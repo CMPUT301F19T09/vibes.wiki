@@ -26,6 +26,7 @@
 - [Object-Oriented Analysis](https://github.com/CMPUT301F19T09/vibes/wiki/UML-Class-Diagram)
 - User Interface Mockups and Storyboard Sequences
 - [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-2)
+- [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup)
 
 
 ## Project Part 3 Deliverables
