@@ -11,6 +11,7 @@
 - Contributed to the UI 
 ### Grayson Germsheid
 - Contributed to the UI 
+- Worked on the UML diagram
 ### Josh Sabet
 - Contributed to the UI 
 ### Taylor Zowtuk
