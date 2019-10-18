@@ -11,16 +11,15 @@ On this page, you are going to find any special terminology we have in the appli
 - **Scared Mood:** Fearful; frightened.
 - **Content Mood:** In a state of peaceful neutrality.
 - **Hysterical Mood:** Affected by or deriving from wildly uncontrolled emotion - extremely joyful.
-- **Mood Event:** Feelings/opinions on an event on a specific date.
 - **Event:** An event can be anything from daily individual activities to social events that a user can respond to with a mood event.
-- **Participant:** A user that participates in an event/mood.
+- **Mood Event:** Feelings/opinions about an event on a specific date.
 - **Mood Change:** A user going back on a mood he recorded, and changing properties related to it.
+- **Participant:** A user that participates in an event/mood.
 - **User:** An individual that uses the application to record moods.
 - **Primary User:** The user using the app and in a particular session. 
 - **Second User:** A nonprimary user that isn't in session, but is registered with the app. 
 - **State of a user:** The state of a user corresponds to the final situation of a user. It can be related to the latest mood that a user created or edited.
 - **User's comment:** The users can post reasoning to their moods. A user can view the reason for a mood.
-- **Mood Event:** A mood event is a mood that can have more than one participant. It can have the same properties that a mood has. (Same as Event)
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
