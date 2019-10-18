@@ -14,6 +14,7 @@
 - Worked on the UML diagram
 ### Josh Sabet
 - Contributed to the UI 
+- Worked on the UML diagram
 ### Taylor Zowtuk
 - Contributed to the UI
 - Created product backlog
