@@ -9,6 +9,7 @@
 - Contributed to the UML
 ### Adrian Leung
 - Contributed to the UI 
+- Created UI Designs
 ### Grayson Germsheid
 - Contributed to the UI 
 - Worked on the UML diagram
