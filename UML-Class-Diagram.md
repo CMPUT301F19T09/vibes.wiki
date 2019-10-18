@@ -1,1 +1,1 @@
-![Diagram](https://raw.githubusercontent.com/CMPUT301F19T09/vibes/UMLDiagram/doc/uml_diagram.svg?sanitize=true)
+![Diagram](https://raw.githubusercontent.com/CMPUT301F19T09/vibes/UMLDiagram/doc/uml/uml_diagram.svg?sanitize=true)
