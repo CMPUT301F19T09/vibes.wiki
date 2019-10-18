@@ -10,6 +10,7 @@
 ### Adrian Leung
 - Contributed to the UI 
 - Created UI Designs
+- Created Storyboard Sequences
 ### Grayson Germsheid
 - Contributed to the UI 
 - Worked on the UML diagram
