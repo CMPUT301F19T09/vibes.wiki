@@ -3,14 +3,16 @@ On this page, you are going to find any special terminology we have in the appli
 
 ### Terminology
 - **Mood-tracking app:** An application that helps you record your feelings and moods and analyze them in a timeline.
-- **User:** The individual that uses the application to record moods.
-- **Moods:** Feelings/Opinions on an event or a specific date.
-- **Event:** An event can be anything from daily individual activities to social events that have more than than one participant.
-- **Participant:** A user that is somehow related to an event.
+- **Emotion:** A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.
+- **Mood:** A temporary state of mind or feeling. It is a long term concept.
+- **Mood Event:** Feelings/opinions on an event or a specific date.
+- **Event:** An event can be anything from daily individual activities to social events that a user can would respond to with a mood event.
+- **Participant:** A user that participates in an event/mood.
 - **Mood Change:** A user going back on a mood he recorded, and changing properties related to it.
-- **User:** The user using the app and looking at the screen. The first user can view information on the second user and see events and moods. 
-- **Second User:** A user registered with a unique username but is not the user operating a session(First User). When a first user is looking at a user on the app. The user he is looking at is defined as the second user.
-- **State of a user:** The state of a user corresponds to the final situation of a user. It can be related to the latest event that a user participated in or a mood that he posted, or edited.
+- **User:** An individual that uses the application to record moods.
+- **Primary User:** The user using the app and in a particular session. 
+- **Second User:** A nonprimary user that isn't in session, but is registered with the app. 
+- **State of a user:** The state of a user corresponds to the final situation of a user. It can be related to the latest mood that a user created or edited.
 - **User's comment:** The users can post reasoning to their moods. A user can view the reason for a mood.
 - **Mood Event:** A mood event is a mood that can have more than one participant. It can have the same properties that a mood has. (Same as Event)
 
