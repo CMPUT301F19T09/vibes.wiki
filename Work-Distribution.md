@@ -1,10 +1,12 @@
 # Part 2 - to be updated.
 ### Fatih Aktas
 - Contributed to the UI
+- Combined the Mock Descriptions with the UI Designs
 - Created Android Studio project
-- Created general wiki layout
-- Created some UI mockup descriptions
-- Added project details/links on wiki
+- Worked on the home page of Wiki
+- Worked on the glossary, Terminology and competitive apps.
+- Created some of UI mockup descriptions
+- Contributed to the UML
 ### Adrian Leung
 - Contributed to the UI 
 ### Grayson Germsheid
