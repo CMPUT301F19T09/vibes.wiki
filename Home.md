@@ -24,7 +24,7 @@
 - [Product Backlog](https://github.com/CMPUT301F19T09/vibes/projects/1)
 - [Glossary and Information Sources](https://github.com/CMPUT301F19T09/vibes/wiki/Glossary-and-Information-Sources)
 - [Object-Oriented Analysis](https://github.com/CMPUT301F19T09/vibes/wiki/UML-Class-Diagram)
-- Storyboard Sequences
+- [Storyboard Sequences](https://github.com/CMPUT301F19T09/vibes/wiki/Storyboard-Sequences)
 - [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup)
 - [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-2)
 
