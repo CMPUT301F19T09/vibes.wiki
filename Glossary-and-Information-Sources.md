@@ -18,8 +18,8 @@ On this page, you are going to find any special terminology we have in the appli
 - **User:** An individual that uses the application to record moods.
 - **Primary User:** The user using the app and in a particular session. 
 - **Second User:** A nonprimary user that isn't in session, but is registered with the app. 
-- **State of a user:** The state of a user corresponds to the final situation of a user. It can be related to the latest mood that a user created or edited.
-- **User's comment:** The users can post reasoning to their moods. A user can view the reason for a mood.
+- **State of a user:** The state of a user corresponds to the last mood of a user.
+- **Mood context:** The users can post reasonings for their moods.
 
 ### Competetive Apps on Mood Tracking
 1. Daylio
