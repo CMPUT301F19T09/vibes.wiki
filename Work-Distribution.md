@@ -1,4 +1,4 @@
-# Part 2 - to be updated.
+# Part 2
 ### Fatih Aktas
 - Contributed to the general UI
 - Combined the Mock Descriptions with the UI Designs prepared by Adrian and David
