@@ -1,7 +1,7 @@
 # Part 2 - to be updated.
 ### Fatih Aktas
-- Contributed to the UI
-- Combined the Mock Descriptions with the UI Designs
+- Contributed to the general UI
+- Combined the Mock Descriptions with the UI Designs prepared by Adrian and David
 - Created Android Studio project
 - Worked on the home page of Wiki
 - Worked on the glossary, Terminology and competitive apps.
