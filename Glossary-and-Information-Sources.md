@@ -3,10 +3,12 @@ On this page, you are going to find any special terminology we have in the appli
 
 ### Terminology
 - **Mood-tracking app:** An application that helps you record your feelings and moods and analyze them in a timeline.
-- **Emotion:** A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.
-- **Mood:** A temporary state of mind or feeling. It is a long term concept.
-- **Mood Event:** Feelings/opinions on an event or a specific date.
-- **Event:** An event can be anything from daily individual activities to social events that a user can would respond to with a mood event.
+- **Emotion:** A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.<sup>1</sup>
+- **Mood:** A temporary state of mind or feeling. It is a long term concept.<sup>2</sup>
+- **Happy Feeling:** Feeling or showing pleasure or contentment.
+
+- **Mood Event:** Feelings/opinions on an event on a specific date.
+- **Event:** An event can be anything from daily individual activities to social events that a user can respond to with a mood event.
 - **Participant:** A user that participates in an event/mood.
 - **Mood Change:** A user going back on a mood he recorded, and changing properties related to it.
 - **User:** An individual that uses the application to record moods.
@@ -40,6 +42,9 @@ On this page, you are going to find any special terminology we have in the appli
 11. MindShift
 [Android](https://play.google.com/store/apps/details?id=com.bstro.MindShift&hl=en_GB) | [IOS](https://itunes.apple.com/us/app/mindshift-cbt-anxiety-canada/id634684825?mt=8)
 
+### Citations
+<sub>[1] https://www.lexico.com/en/definition/emotion</sub>
+<sub>[2] https://www.lexico.com/en/definition/mood</sub>
 ### License
 MIT License
 
