@@ -3,10 +3,14 @@ On this page, you are going to find any special terminology we have in the appli
 
 ### Terminology
 - **Mood-tracking app:** An application that helps you record your feelings and moods and analyze them in a timeline.
-- **Emotion:** A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.<sup>1</sup>
-- **Mood:** A temporary state of mind or feeling. It is a long term concept.<sup>2</sup>
-- **Happy Feeling:** Feeling or showing pleasure or contentment.
-
+- **Emotion:** A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.
+- **Mood:** A temporary state of mind or feeling. It is a long term concept.
+- **Happy Mood:** Feeling or showing pleasure or contentment.
+- **Sad Mood:** Feeling or showing sorrow; unhappy.
+- **Mad Mood:** In a frenzied mental
+- **Scared Mood:** Fearful; frightened.
+- **Content Mood:** In a state of peaceful neutrality.
+- **Hysterical Mood:** Affected by or deriving from wildly uncontrolled emotion - extremely joyful.
 - **Mood Event:** Feelings/opinions on an event on a specific date.
 - **Event:** An event can be anything from daily individual activities to social events that a user can respond to with a mood event.
 - **Participant:** A user that participates in an event/mood.
@@ -43,8 +47,10 @@ On this page, you are going to find any special terminology we have in the appli
 [Android](https://play.google.com/store/apps/details?id=com.bstro.MindShift&hl=en_GB) | [IOS](https://itunes.apple.com/us/app/mindshift-cbt-anxiety-canada/id634684825?mt=8)
 
 ### Citations
-<sub>[1] https://www.lexico.com/en/definition/emotion</sub>
-<sub>[2] https://www.lexico.com/en/definition/mood</sub>
+Mood definitions are taken from:
+[Oxford Dictionary](https://www.lexico.com/en/definition/emotion)
+
+
 ### License
 MIT License
 
