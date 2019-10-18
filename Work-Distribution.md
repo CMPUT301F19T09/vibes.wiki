@@ -25,5 +25,7 @@
 - Added scrum minutes section to wiki
 ### David Herczeg
 - Contributed to the UI 
+- Created UI Designs  
+- Created Storyboard Sequences  
 # Part 3
 To be completed.
