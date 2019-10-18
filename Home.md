@@ -20,10 +20,11 @@
 <tr>
 </table>
 
+- [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-2)
+
 ## Project Part 2 Deliverables
 - [Product Backlog](https://github.com/CMPUT301F19T09/vibes/projects/1)
 - [Glossary and Information Sources](https://github.com/CMPUT301F19T09/vibes/wiki/Glossary-and-Information-Sources)
-- [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-2)
 - Object-Oriented Analysis
 - Story Flow
 
