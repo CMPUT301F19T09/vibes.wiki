@@ -35,3 +35,6 @@ Meeting skipped due to holiday.
 
 ## [Thursday, October 17th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-17th,-2019)
 Project part 2 review
+
+## [Sunday, October 20th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-October-20th,-2019)
+Retrospective for part 2 and planning.
