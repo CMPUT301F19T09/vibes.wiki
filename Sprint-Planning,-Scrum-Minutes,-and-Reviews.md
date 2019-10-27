@@ -41,3 +41,6 @@ Retrospective for part 2 and planning for project part 3.
 
 ## [Thursday, October 24th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-24th,-2019)
 Project part 3 scrum
+
+## [Sunday, October 27th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-October-27th,-2019)
+Project part 3 scrum
