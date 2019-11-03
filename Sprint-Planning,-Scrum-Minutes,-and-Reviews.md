@@ -44,3 +44,10 @@ Project part 3 scrum
 
 ## [Sunday, October 27th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-October-27th,-2019)
 Project part 3 scrum
+
+## [Thursday, October 31st, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-October-31st,-2019)
+Project part 3 scrum
+
+## [Sunday, November 3rd, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-November-3rd,-2019)
+Project part 3 scrum
+
