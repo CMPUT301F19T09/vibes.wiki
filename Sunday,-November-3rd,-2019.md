@@ -6,11 +6,11 @@
 
 Extra meeting's during the week to begin integration.
 
-Monday 5:00pm - Taylor, David, Adrian, Grayson (5:30)
+Monday 5:00pm - Taylor, David, Adrian, Fatih, Grayson (5:30)
 
-Tuesday 2:00pm - Taylor, Grayson, Adrian (4:00 maybe), Josh (maybe)
+Tuesday 2:00pm - Taylor, Grayson, Adrian (4:00 maybe), Fatih (6:00pm), Josh (maybe)
 
-Wednesday 1:00pm - Taylor, Grayon, Josh, 4:00 - David 5:00 - Adrian
+Wednesday 1:00pm - Taylor, Grayon, Josh, 4:00 - David 5:00 - Adrian, Fatih
 
 Thursday 2:00 - Taylor, Grayson, Adrian, Josh, David
 
