@@ -14,6 +14,8 @@ On this page, you are going to find any special terminology we have in the appli
 - **Event:** An event can be anything from daily individual activities to social events that a user can respond to with a mood event.
 - **Mood Event:** Feelings/opinions about an event on a specific date.
 - **Mood Change:** A user going back on a mood he recorded, and changing properties related to it.
+- **Mood Location:**: Where a mood event occurred; GPS longitude and latitude coordinates.
+- **Mood History:**: A collection of mood events. The user can add to their mood history or, edit and delete a particular mood event from their collection. The user can request to view the latest moods of users that they follow in a follower's mood history.
 - **Participant:** A user that participates in an event/mood.
 - **User:** An individual that uses the application to record moods.
 - **Primary User:** The user using the app and in a particular session. 
