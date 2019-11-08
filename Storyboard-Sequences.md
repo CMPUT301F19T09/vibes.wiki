@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T09/vibes/blob/devel/doc/design/wiki/flow.png)
+![](https://github.com/CMPUT301F19T09/vibes/blob/devel/doc/design/wiki/flow_part3.png)
