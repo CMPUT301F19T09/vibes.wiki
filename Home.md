@@ -30,7 +30,7 @@
 
 ## Project Part 3 Deliverables
 - [Sprint Planning and Reviews](https://github.com/CMPUT301F19T09/vibes/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews)
-- [Emotion Choices]
+- [Emotion Choices](https://github.com/CMPUT301F19T09/vibes/wiki/_new)
 
 ## Project Part 4 Deliverables
 Coming soon.
