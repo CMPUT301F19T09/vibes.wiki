@@ -2,7 +2,7 @@ Psychologist Robert Plutchik stated that there are eight basic emotions: joy, tr
 
 Since joy and happiness are synonymous, we have decided to call joy happiness. We also decided to include love as well despite the fact it is not a basic emotion as we believe there would demand for it.
 
-The colours attributed to each emotion are derived from the Plutchik wheel. With the exeption of love which was chosen to be pink.
+The colours attributed to each emotion are derived from the Plutchik wheel. With the exception of love which was chosen to be pink.
 
 References:
 https://www.6seconds.org/2017/04/27/plutchiks-model-of-emotions/
