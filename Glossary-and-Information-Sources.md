@@ -52,7 +52,9 @@ On this page, you are going to find any special terminology we have in the appli
 
 ### Citations
 Mood definitions are taken from:
+
 [Oxford Dictionary](https://www.lexico.com/en/definition/emotion)
+
 [Merriam Webster](https://www.merriam-webster.com/dictionary/disgust)
 
 
