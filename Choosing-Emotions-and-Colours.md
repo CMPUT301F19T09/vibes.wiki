@@ -6,4 +6,4 @@ The colours attributed to each emotion are derived from the Plutchik wheel. With
 
 Sources:
 - https://www.6seconds.org/2017/04/27/plutchiks-model-of-emotions/
--https://www.researchgate.net/profile/Amit_Pimpalkar/publication/309180696_Review_on_Developing_Corpora_for_Sentiment_Analysis_Using_Plutchik's_Wheel_of_Emotions_with_Fuzzy_Logic/links/5bd1f48092851c6b278f20b3/Review-on-Developing-Corpora-for-Sentiment-Analysis-Using-Plutchiks-Wheel-of-Emotions-with-Fuzzy-Logic.pdf
+- https://www.researchgate.net/profile/Amit_Pimpalkar/publication/309180696_Review_on_Developing_Corpora_for_Sentiment_Analysis_Using_Plutchik's_Wheel_of_Emotions_with_Fuzzy_Logic/links/5bd1f48092851c6b278f20b3/Review-on-Developing-Corpora-for-Sentiment-Analysis-Using-Plutchiks-Wheel-of-Emotions-with-Fuzzy-Logic.pdf
