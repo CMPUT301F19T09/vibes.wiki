@@ -28,4 +28,11 @@
 - Created UI Designs  
 - Created Storyboard Sequences  
 # Part 3
+### Adrian Leung
+- Contributed to the UI design
+- Updated Storyboard Sequences
+- Created user class
+- Contributed to implementing real-time updates
+- Created the profile fragment
+- Created app icon
 To be completed.
