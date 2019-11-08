@@ -1,6 +1,6 @@
 Psychologist Robert Plutchik stated that there are eight basic emotions: joy, trust, fear, surprise, sadness, anticipation, anger, and disgust. Each of these emotions has a compliment (i.e. an opposite emotion) joy and sadness, trust and disgust, fear and anger, surprise and anticipation. 
 
-As all emotions are a combination of these emotions, feeling any emotion implies feeling a combination of these basic eight emotions (possible just one e.g. anger). For this reason, believe the user should always be able to pick an emotion he/she feels relevant.
+As all emotions are a combination of these emotions, feeling any emotion implies feeling a combination of these basic eight emotions (possibly just one e.g. anger). For this reason, believe the user should always be able to pick an emotion he/she feels relevant.
 
 Since joy and happiness are synonymous, we have decided to call joy happiness. We also decided to include love as well despite the fact it is not a basic emotion as we believe there would demand for it.
 
