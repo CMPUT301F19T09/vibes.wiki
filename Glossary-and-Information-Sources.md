@@ -26,6 +26,9 @@ On this page, you are going to find any special terminology we have in the appli
 - **State of a user:** The state of a user corresponds to the last mood of a user.
 - **Mood context:** The users can post reasonings for their moods.
 
+### Choosing Emotions and Colours
+You can find more information on how we picked emotions on this [page](https://github.com/CMPUT301F19T09/vibes/wiki/Choosing-Emotions-and-Colours).
+
 ### Competetive Apps on Mood Tracking
 1. Daylio
 [Android](https://play.google.com/store/apps/details?id=net.daylio&hl=en) | [IOS](https://itunes.apple.com/us/app/daylio-journal-diary-moods/id1194023242?mt=8)
@@ -56,6 +59,7 @@ Mood definitions are taken from:
 [Oxford Dictionary](https://www.lexico.com/en/definition/emotion)
 
 [Merriam Webster](https://www.merriam-webster.com/dictionary/disgust)
+
 
 
 ### License
