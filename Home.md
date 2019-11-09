@@ -35,7 +35,7 @@
 - [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup#part-3)
 - [Object-Oriented Analysis](https://github.com/CMPUT301F19T09/vibes/wiki/UML-Class-Diagram#part-3)
 - [Storyboard Sequences](https://github.com/CMPUT301F19T09/vibes/wiki/Storyboard-Sequences#part-3)
-- [Java Docs](https://github.com/CMPUT301F19T09/vibes/tree/master/doc/javadoc)
+- [Java Docs](https://cmput301f19t09.github.io/vibes/)
 
 ## Project Part 4 Deliverables
 Coming soon.
