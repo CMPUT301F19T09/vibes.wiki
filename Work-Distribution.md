@@ -35,4 +35,14 @@
 - Contributed to implementing real-time updates
 - Created the profile fragment
 - Created app icon
+### Taylor Zowtuk
+- US 01.01.01; created Event and MoodEvent
+- US 06.01.01 (in-complete); implemented a number of API's and libraries
+- US 01.04.01; created Add/EditFragment
+- Updated Glossary from part 2 feedback
+- Updated UI Mockup
+- Created GitPages for hosting javadocs
+- Implemented intent test login class and automated disabling animations
+
+# Part 4
 To be completed.
