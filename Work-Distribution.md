@@ -43,6 +43,7 @@
 - Updated UI Mockup
 - Created GitPages for hosting javadocs
 - Implemented intent test login class and automated disabling animations
+- Recorded meeting minutes for 6 scrums
 
 # Part 4
 To be completed.
