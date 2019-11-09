@@ -28,6 +28,17 @@
 - Created UI Designs  
 - Created Storyboard Sequences  
 # Part 3
+### Fatih Aktas
+- US 06.02.01
+- US 06.03.01
+### Grayson Germsheid
+- MainActivity
+- US 04.01.01 
+- US 01.03.01
+- US 05.03.01
+### Josh Sabet
+- US 01.02.01 
+- US 05.02.01
 ### Adrian Leung
 - Contributed to the UI design
 - Updated Storyboard Sequences
@@ -44,6 +55,9 @@
 - Created GitPages for hosting javadocs
 - Implemented intent test login class and automated disabling animations
 - Recorded meeting minutes for 6 scrums
+### David Herczeg
+- Login activity
+- Authentication/splash
 
 # Part 4
 To be completed.
