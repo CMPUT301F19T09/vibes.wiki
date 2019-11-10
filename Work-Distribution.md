@@ -31,6 +31,9 @@
 ### Fatih Aktas
 - US 06.02.01
 - US 06.03.01
+- Created the map fragment
+- Contributed to the UI design
+- Updated Storyboard Sequences
 ### Grayson Germsheid
 - MainActivity
 - US 04.01.01 
