@@ -43,8 +43,7 @@
 - US 01.02.01 
 - US 05.02.01
 - Created EmotionalState
-- Created FollowingFragment
-- Created FollowingFragmentAdapter
+- Created FollowingFragment and its adapter
 - Chose emotions, emotion images, and emotion colours
 - Wrote reasons for choosing the emotions we chose
 ### Adrian Leung
