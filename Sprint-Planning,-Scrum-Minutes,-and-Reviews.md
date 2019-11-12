@@ -54,5 +54,5 @@ Project part 3 scrum
 ## [Thursday, November 7th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-November-7th,-2019)
 Project part 3 review
 
-## [Tuesday, November 12th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-November-7th,-2019)
+## [Tuesday, November 12th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Tuesday,-November-12th,-2019)
 Retrospective for part 3 and planning for project part 4
