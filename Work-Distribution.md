@@ -61,6 +61,7 @@
 - US 01.01.01; created Event and MoodEvent
 - US 06.01.01 (in-complete); implemented a number of API's and libraries
 - US 01.04.01; created Add/EditFragment
+- US 02.01.01; restrict reason input
 - Updated Glossary from part 2 feedback
 - Updated UI Mockup
 - Created GitPages for hosting javadocs
