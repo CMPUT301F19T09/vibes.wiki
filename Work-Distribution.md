@@ -42,6 +42,11 @@
 ### Josh Sabet
 - US 01.02.01 
 - US 05.02.01
+- Created EmotionalState
+- Created FollowingFragment
+- Created FollowingFragmentAdapter
+- Chose emotions, emotion images, and emotion colours
+- Wrote reasons for choosing the emotions we chose
 ### Adrian Leung
 - Contributed to the UI design
 - Updated Storyboard Sequences
