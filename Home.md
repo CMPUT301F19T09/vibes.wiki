@@ -29,7 +29,7 @@
 - [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-2)
 
 ## Project Part 3 Deliverables
-- [Sprint Planning and Reviews](https://github.com/CMPUT301F19T09/vibes/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews)
+- [Sprint Planning and Reviews]vibes/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews#sunday-october-20th-2019)
 - [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-3)
 - [Choosing Emotions and Colours](https://github.com/CMPUT301F19T09/vibes/wiki/Choosing-Emotions-and-Colours)
 - [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup#part-3)
