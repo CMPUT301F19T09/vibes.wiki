@@ -31,7 +31,10 @@
 ### Fatih Aktas
 - US 06.02.01
 - US 06.03.01
-- Created the map fragment
+- Created the map fragment to show the primary user's moods
+- Updated the map fragment to show the last mood of the people being followed
+- Created a map filter dialog to filter things in the map
+- Created a layout for filtering the moods in the main list.
 - Contributed to the UI design
 - Updated Storyboard Sequences
 ### Grayson Germsheid
