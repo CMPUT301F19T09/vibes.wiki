@@ -33,7 +33,9 @@ Overlapping moodevents on map issues.
 
 Everyone closed outstanding issues and branches.
 
-Finish documentation, unit and intent tests for previous part.
+Finish documentation, unit and intent tests for the previous part.
+
+Need to restrict access to private information.
 
 Email Jakaria the token keys.
 
