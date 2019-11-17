@@ -56,3 +56,6 @@ Project part 3 review
 
 ## [Tuesday, November 12th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Tuesday,-November-12th,-2019)
 Retrospective for part 3 and planning for project part 4
+
+## Thursday, October 14th, 2019
+Meeting skipped due to reading week and proximity of last and next meeting
