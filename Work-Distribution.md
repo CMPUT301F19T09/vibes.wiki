@@ -68,8 +68,10 @@
 - Implemented intent test login class and automated disabling animations
 - Recorded meeting minutes for 6 scrums
 ### David Herczeg
-- Login activity
-- Authentication/splash
+- Login, sign up, and splash activity
+- Authenticate users using Firebase Authentication
+- Store user data in Firebase Store.
+- Intent testing for sign up activity
 
 # Part 4
 To be completed.
