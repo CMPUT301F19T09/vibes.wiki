@@ -86,7 +86,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Used the following links for grabbing location from GPS but code was modified for our use:
+
 https://developer.android.com/training/location/receive-location-updates
+
 https://github.com/android/location-samples/tree/master/LocationUpdates
 
 Copyright 2019 Google LLC
