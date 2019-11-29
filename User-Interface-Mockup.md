@@ -6,3 +6,6 @@ You can access the interactive app mockup from [here](https://projects.invisiona
 
 # Part 3
 ![](https://github.com/CMPUT301F19T09/vibes/blob/master/doc/design/wiki/ui_mockup_part3.png?raw=true)
+
+# Part 4
+![](https://github.com/CMPUT301F19T09/vibes/blob/master/doc/design/wiki/ui_mockup_part4.png?raw=true)
