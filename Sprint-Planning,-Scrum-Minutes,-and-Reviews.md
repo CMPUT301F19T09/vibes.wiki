@@ -63,9 +63,11 @@ Meeting skipped due to reading week and proximity of last and next meeting
 ## [Sunday, November 17th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-November-17th,-2019)
 Project part 4 scrum
 
-## [Sunday, November 17th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-November-21st,-2019)
+## [Thursday, November 21st, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-November-21st,-2019)
 Project part 4 scrum
 
-## [Sunday, November 17th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-November-24th,-2019)
+## [Sunday, November 24th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Sunday,-November-24th,-2019)
 Project part 4 scrum
 
+## [Thursday, November 28th, 2019](https://github.com/CMPUT301F19T09/vibes/wiki/Thursday,-November-28th,-2019)
+Project part 4 review - WE ARE DONE HURRAY
