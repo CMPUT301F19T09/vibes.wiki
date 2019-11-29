@@ -39,4 +39,10 @@
 - [Java Docs](https://cmput301f19t09.github.io/vibes/)
 
 ## Project Part 4 Deliverables
-Coming soon.
+- [Sprint Planning and Reviews](https://github.com/CMPUT301F19T09/vibes/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews#sunday-october-20th-2019)
+- [Work Distribution](https://github.com/CMPUT301F19T09/vibes/wiki/Work-Distribution#part-4)
+- [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup#part-4)
+- [Object-Oriented Analysis](https://github.com/CMPUT301F19T09/vibes/wiki/UML-Class-Diagram#part-4)
+- [Storyboard Sequences](https://github.com/CMPUT301F19T09/vibes/wiki/Storyboard-Sequences#part-4)
+- [Java Docs](https://cmput301f19t09.github.io/vibes/)
+- [Helpful Contributions]()
