@@ -60,8 +60,6 @@ Mood definitions are taken from:
 
 [Merriam Webster](https://www.merriam-webster.com/dictionary/disgust)
 
-
-
 ### License
 MIT License
 
