@@ -45,4 +45,3 @@
 - [Object-Oriented Analysis](https://github.com/CMPUT301F19T09/vibes/wiki/UML-Class-Diagram#part-4)
 - [Storyboard Sequences](https://github.com/CMPUT301F19T09/vibes/wiki/Storyboard-Sequences#part-4)
 - [Java Docs](https://cmput301f19t09.github.io/vibes/)
-- [Helpful Contributions]()
