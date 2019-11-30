@@ -20,6 +20,8 @@
 <tr>
 </table>
 
+- [Project Problem Description](https://github.com/CMPUT301F19T09/vibes/wiki/Project-Problem-Description)
+
 ## Project Part 2 Deliverables
 - [Product Backlog](https://github.com/CMPUT301F19T09/vibes/projects/1)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301F19T09/vibes/wiki/Sprint-Planning,-Scrum-Minutes,-and-Reviews)
