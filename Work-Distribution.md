@@ -74,4 +74,28 @@
 - Intent testing for sign up activity
 
 # Part 4
-To be completed.
+### Fatih Aktas
+- US 04.02.01
+- #101
+- Updated Wiki
+### Grayson Germsheid
+- US 02.03.01
+- #69
+- Major bugfixes
+### Josh Sabet
+- US 02.02.01
+- Update UML
+### Adrian Leung
+- US 05.01.01
+- Major bugfixes
+- Search fragment
+- Updated JavaDocs
+### Taylor Zowtuk
+- US 06.01.01
+- #100
+- Add to UI mockup & storyboard sequence
+- Intent Tests
+- Unit Tests
+- Recorded meeting minutes for 5 scrums
+### David Herczeg
+- N/A
