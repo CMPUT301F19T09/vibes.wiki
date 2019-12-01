@@ -81,8 +81,8 @@
 - Helped with basic intent Tests
 - Updated emoticons of the emotions
 - Log out implementation
+- Implemented retrieving a forgotten password
 - Updated Wiki
-- Password retrieval implementation
 ### Grayson Germsheid
 - US 02.03.01
 - #69
