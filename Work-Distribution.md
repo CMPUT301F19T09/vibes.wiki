@@ -79,8 +79,9 @@
 - #101 - Clusterization in the map
 - Updated Wiki
 - Add to UI mockup & storyboard sequence
-- Wrote basic intent Tests
+- Helped with basic intent Tests
 - Updated emoticons
+- Log out implementation
 ### Grayson Germsheid
 - US 02.03.01
 - #69
