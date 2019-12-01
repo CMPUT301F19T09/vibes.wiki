@@ -82,6 +82,7 @@
 - Updated emoticons of the emotions
 - Log out implementation
 - Updated Wiki
+- Password retrieval implementation
 ### Grayson Germsheid
 - US 02.03.01
 - #69
