@@ -75,13 +75,13 @@
 
 # Part 4
 ### Fatih Aktas
-- US 04.02.01
-- #101 - Clusterization in the map
-- Updated Wiki
+- US 04.02.01; implemented a filter for mood lists
+- #101; Clusterization in the map for overlapping points
 - Add to UI mockup & storyboard sequence
 - Helped with basic intent Tests
-- Updated emoticons
+- Updated emoticons of the emotions
 - Log out implementation
+- Updated Wiki
 ### Grayson Germsheid
 - US 02.03.01
 - #69
