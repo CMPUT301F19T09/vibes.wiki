@@ -76,8 +76,11 @@
 # Part 4
 ### Fatih Aktas
 - US 04.02.01
-- #101
+- #101 - Clusterization in the map
 - Updated Wiki
+- Add to UI mockup & storyboard sequence
+- Wrote basic intent Tests
+- Updated emoticons
 ### Grayson Germsheid
 - US 02.03.01
 - #69
