@@ -103,4 +103,4 @@
 - Unit Tests
 - Recorded meeting minutes for 5 scrums
 ### David Herczeg
-- N/A
+- US 02.03.01; Overridden with Grayson's implementation
