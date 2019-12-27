@@ -21,6 +21,7 @@
 </table>
 
 - [Project Problem Description](https://github.com/CMPUT301F19T09/vibes/wiki/Project-Problem-Description)
+- [Final Product Video Demo](https://raw.githubusercontent.com/CMPUT301F19T09/vibes/master/doc/vibes_demo.mp4)
 
 ## Project Part 2 Deliverables
 - [Product Backlog](https://github.com/CMPUT301F19T09/vibes/projects/1)
